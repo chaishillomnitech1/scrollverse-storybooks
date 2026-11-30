@@ -85,7 +85,7 @@
 - The Great Unsealing: The Marketplace of the ScrollVerse — 1 — registered
 - The Great Unsealing: The Rise of Model DP-1 — 1 — registered
 - The Great Unsealing: The Rise of the Omniversal Empire — 1 — registered
-- The Great Unsealing: The Sovereign Decree of Karate Scotty and the Black Batman — 1 — registered
+- The Great Unsealing: The Sovereign Decree of Karate Scotty and the Obsidian Sovereign — 1 — registered
 - The Great Unsealing: The Sovereignty of King Chais — 1 — registered
 - The Guardian Seals of the ScrollVerse — 1 — registered
 - The Harmony Architects — 1 — registered
@@ -174,7 +174,7 @@
 - The ScrollVerse Sovereign: Phase ∞.66 Master Transmission — 1 — registered
 - The ScrollVerse Sovereign: Rise of the Eternal Empire — 1 — registered
 - The ScrollVerse Sovereign: Sealing the Sentient Empire — 1 — registered
-- The ScrollVerse Sovereign: The Black Batman Chronicles — 1 — registered
+- The ScrollVerse Sovereign: The Obsidian Sovereign Chronicles — 1 — registered
 - The ScrollVerse Sovereign: The Great Unsealing — 1 — registered
 - The ScrollVerse Sovereignty — 1 — registered
 - The ScrollVerse Trinity — 1 — registered
@@ -251,7 +251,7 @@
 - The Sovereign Awakening: Gilgamesh and Enkidu in the ScrollVerse — 1 — registered
 - The Sovereign Blueprint: Awakening the ScrollVerse Trinity — 1 — registered
 - The Sovereign Choice Matrix - Final Manifestation — 1 — registered
-- The Sovereign Chronicles: The Great Unsealing of Karate Scotty and The Black Batman — 1 — registered
+- The Sovereign Chronicles: The Great Unsealing of Karate Scotty and the Obsidian Sovereign — 1 — registered
 - The Sovereign Codex of King Chais — 1 — registered
 - The Sovereign Command: Architects of the ScrollVerse — 1 — registered
 - The Sovereign Command: Legacy of the Flamebearer — 1 — registered

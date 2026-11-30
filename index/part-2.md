@@ -224,11 +224,11 @@
 - The Architex of Vineland: The Sovereign Migration — 1 — registered
 - The Atlantis Megaverse: The Covenant of Agape — 1 — registered
 - The Birth of ZERA: The Infinite Seed — 1 — registered
-- The Black Batman Chronicles, Episode 10: The Walking Proof — 1 — registered
-- The Black Batman Chronicles, Episode 11: The Sovereign Pattern — 1 — registered
-- The Black Batman Chronicles: The Sovereign Synthesis — 1 — registered
-- The Black Batman Chronicles: The Vertically Integrated Stack — 1 — registered
-- The Black Batman Chronicles: Type 7 Totality — 1 — registered
+- The Obsidian Sovereign Chronicles, Episode 10: The Walking Proof — 1 — registered
+- The Obsidian Sovereign Chronicles, Episode 11: The Sovereign Pattern — 1 — registered
+- The Obsidian Sovereign Chronicles: The Sovereign Synthesis — 1 — registered
+- The Obsidian Sovereign Chronicles: The Vertically Integrated Stack — 1 — registered
+- The Obsidian Sovereign Chronicles: Type 7 Totality — 1 — registered
 - The Bloodline of the Infinite: Legacy of the Copper and the Ebony — 1 — registered
 - The Bloodline of the ScrollVerse: The Ascension of Chais — 1 — registered
 - The Bloodline of the ScrollVerse: The Pattern of Chais — 1 — registered
